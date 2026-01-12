@@ -1,0 +1,25 @@
+{
+  "name": "directus-blank-starter",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "directus start",
+    "start": "directus start",
+    "bootstrap": "directus bootstrap"
+  },
+  "directus:template": {
+    "name": "Blank",
+    "description": "Start with a blank slate.",
+    "template": null,
+    "frontends": null
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "directus": "^11.14.0",
+    "dotenv": "^17.2.3",
+    "knex": "^3.1.0",
+    "pg": "^8.16.3",
+    "sqlite3": "^5.1.7"
+  }
+}
