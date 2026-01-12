@@ -1,3 +1,4 @@
+directus/data
 node_modules
 .env
 data.db
