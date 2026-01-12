@@ -35,7 +35,7 @@ Dự án quản lý thiết bị công nghệ được xây dựng trên nền t
 
 ```bash
 git clone https://github.com/ThagDev/StorageManage.git
-cd my-directus-project
+cd tech-equipment-manager
 ```
 
 ### 2. Cài đặt dependencies
@@ -75,10 +75,10 @@ CACHE_ENABLED=false
 
 # Uploads
 STORAGE_LOCATIONS="local"
-STORAGE_LOCAL_ROOT="./directus/uploads"
+STORAGE_LOCAL_ROOT="./tech-equipment-manager/uploads"
 
 # Extensions
-EXTENSIONS_PATH="./directus/extensions"
+EXTENSIONS_PATH="./tech-equipment-manager/extensions"
 ```
 
 #### 🔹 Chạy với PostgreSQL (Production)
@@ -131,8 +131,8 @@ npm start
 ## � Cấu trúc thư mục
 
 ```
-my-directus-project/
-├── directus/                # Thư mục cấu hình Docker (nếu dùng)
+tech-equipment-manager/
+├── tech-equipment-manager/   # Thư mục cấu hình Docker và uploads
 │   ├── .env.example        # File env mẫu
 │   ├── docker-compose.yaml # Docker config
 │   ├── uploads/            # Thư mục lưu file upload
@@ -159,7 +159,7 @@ my-directus-project/
 Nếu bạn muốn chạy bằng Docker:
 
 ```bash
-cd directus
+cd tech-equipment-manager
 docker compose up -d
 ```
 
